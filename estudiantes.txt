@@ -1,0 +1,4 @@
+Código: 1, Nombre: 1, Nota: 4.0, Estado: Aprobado
+Código: 2, Nombre: 2, Nota: 3.0, Estado: Aprobado
+Código: 4, Nombre: 4, Nota: 5.0, Estado: Aprobado
+Código: 0, Nombre: 0, Nota: 5.0, Estado: Aprobado

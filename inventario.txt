@@ -1,0 +1,22 @@
+==================================================
+       INVENTARIO DE PRODUCTOS
+==================================================
+
+[1]
+  Código    : 1234
+  Nombre    : aguacate
+  Precio    : $3,000.00
+  Cantidad  : 12
+  Categoría : vegetal
+
+[2]
+  Código    : 1234567
+  Nombre    : arepa
+  Precio    : $3,000.00
+  Cantidad  : 12
+  Categoría : vegetal
+
+──────────────────────────────────────────────────
+  Total productos : 2
+  Valor total     : $72,000.00
+──────────────────────────────────────────────────

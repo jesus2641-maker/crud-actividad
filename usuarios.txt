@@ -1,0 +1,56 @@
+====================================================
+        SISTEMA DE USUARIOS - REGISTRO
+====================================================
+
+[1]
+  Documento : 1
+  Nombre    : 1
+  Correo    : 1@gmail.com
+  Rol       : Administrador
+  Estado    : Activo
+
+[2]
+  Documento : 2
+  Nombre    : 2
+  Correo    : 2@gmail.com
+  Rol       : Administrador
+  Estado    : Activo
+
+[3]
+  Documento : 3
+  Nombre    : 3
+  Correo    : 3@gmail.com
+  Rol       : Aprendiz
+  Estado    : Activo
+
+[4]
+  Documento : 4
+  Nombre    : 4
+  Correo    : 4@gmail.com
+  Rol       : Aprendiz
+  Estado    : Activo
+
+[5]
+  Documento : 5
+  Nombre    : 5
+  Correo    : 5@gmail.com
+  Rol       : Aprendiz
+  Estado    : Activo
+
+[6]
+  Documento : 7
+  Nombre    : 7
+  Correo    : 7@gmail.com
+  Rol       : Instructor
+  Estado    : Inactivo
+
+────────────────────────────────────────────────────
+  Total registrados : 6
+  Activos           : 5
+  Inactivos         : 1
+
+  Conteo por rol:
+    Administrador  : 2
+    Aprendiz       : 3
+    Instructor     : 1
+────────────────────────────────────────────────────
